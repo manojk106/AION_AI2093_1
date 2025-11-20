@@ -1,0 +1,7 @@
+scikit-learn==1.6.1
+word2number==1.1
+scipy==1.15.3
+numpy==1.26.0
+category_encoders==2.8.1
+joblib==1.5.1
+pandas==2.3.0

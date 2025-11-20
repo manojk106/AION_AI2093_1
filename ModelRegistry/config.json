@@ -1,0 +1,8 @@
+{
+    "problem_type": "classification",
+    "modelVersion": "1",
+    "targetPath": "AI2093",
+    "models": [
+        "LogisticRegression_StatisticsBased"
+    ]
+}

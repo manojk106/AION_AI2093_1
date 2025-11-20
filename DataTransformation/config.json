@@ -1,0 +1,736 @@
+{
+    "problem_type": "classification",
+    "modelVersion": "1",
+    "target_feature": "gender",
+    "profiler": {
+        "featureDict": [
+            {
+                "feature": "customer_id",
+                "type": "index",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "age",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "gender",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "profession",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "yearly_income",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "metro_city",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "channel",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "product_category",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "offer_tone",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "product",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "brand",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "number_of_dependents",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "years_of_education",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "number_of_credit_cards",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "total_debt",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "savings_balance",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "investment_portfolio_value",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "total_assets",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "average_monthly_expenses",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "number_of_transactions",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "average_transaction_amount",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "credit_score",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "loan_repayment_history",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "net_worth",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "total_liabilities",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_25",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_26",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_27",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_28",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_29",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_30",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_31",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_32",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_33",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_34",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_35",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_36",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_37",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_38",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_39",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_40",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_41",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_42",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_43",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_44",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_45",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_46",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_47",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_48",
+                "type": "numerical",
+                "fillMethod": "median",
+                "categoryEncoding": "na",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_49",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "feature_50",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            },
+            {
+                "feature": "accepted",
+                "type": "categorical",
+                "fillMethod": "mode",
+                "categoryEncoding": "targetEncoding",
+                "outlierDetection": "disable",
+                "outlierOperation": "nochange",
+                "normalizer": "none"
+            }
+        ],
+        "numericalFillMethod": {
+            "Median": "True",
+            "Mean": "False",
+            "KNNImputer": "False",
+            "Max": "False",
+            "Min": "False",
+            "Zero": "False",
+            "Drop": "False"
+        },
+        "categoricalFillMethod": {
+            "Mode": "True",
+            "Zero": "False",
+            "Drop": "False",
+            "MostFrequent": "False"
+        },
+        "categoryEncoding": {
+            "TargetEncoding": "True",
+            "OneHotEncoding": "False",
+            "LabelEncoding": "False",
+            "StringIndexer": "False"
+        },
+        "outlierDetection": {
+            "IQR": "False",
+            "ZSCORE": "False",
+            "IsolationForest": "False",
+            "oneClassSVM": "False",
+            "HalfSpaceTrees": "False"
+        },
+        "driver_forecasts": {
+            "ARIMA": "True",
+            "XGBoost": "False",
+            "SARIMA": "False",
+            "Regression": "False",
+            "Auto_ARIMA": "False",
+            "SARIMAX": "False",
+            "ARIMAX": "False"
+        },
+        "deBiasing": {
+            "FeatureName": "None",
+            "ClassName": "None",
+            "Algorithm": "",
+            "TargetFeature": ""
+        },
+        "outlierDetectionStatus": "False",
+        "outlierDetectionMethod": "None",
+        "misValueRatio": "0.8",
+        "categoricalToNumeric": "True",
+        "categoryMaxLabel": "20",
+        "numericFeatureRatio": "0.7",
+        "bucketing": "False",
+        "num_of_quantiles": "5",
+        "normalization": {
+            "standardScaler": "False",
+            "minMax": "False",
+            "logNormal": "False",
+            "maxAbsScaler": "False",
+            "Normalizer(L2)": "False"
+        },
+        "removeDuplicate": "True",
+        "targetEncodingParams": {
+            "how": {
+                "Mean": "True",
+                "Bayesian Mean": "False"
+            }
+        },
+        "outlierDetectionParams": {
+            "Half space trees": {
+                "n_trees": "5",
+                "height": "3",
+                "window_size": "2",
+                "q": "0.99"
+            },
+            "OneClassSVM": {
+                "nu": "0.2",
+                "q": "0.99"
+            }
+        },
+        "textCleaning": {
+            "removeNoise": "False",
+            "removeNoiseConfig": {
+                "decodeHTML": "True",
+                "removeHyperLinks": "True",
+                "removeMentions": "True",
+                "removeHashtags": "True",
+                "removeEmoji": "True",
+                "unicodeToAscii": "True",
+                "removeNonAscii": "True"
+            },
+            "expandContractions": "False",
+            "normalize": "False",
+            "normalizeMethod": {
+                "lemmatization": "False",
+                "stemming": "False"
+            },
+            "replaceAcronym": "False",
+            "acronymConfig": {
+                "acronymDict": "None"
+            },
+            "correctSpelling": "False",
+            "removeStopwords": "True",
+            "stopWordsConfig": {
+                "extend": "True",
+                "replace": "True",
+                "stopwordsList": []
+            },
+            "removePunctuation": "True",
+            "removePunctuationConfig": {
+                "removePuncWithinTokens": "True"
+            },
+            "removeNumericTokens": "True",
+            "removeNumericConfig": {
+                "removeNumeric_IncludeSpecialCharacters": "True"
+            },
+            "libConfig": {
+                "tokenizationLib": {
+                    "nltk": "True",
+                    "textblob": "False",
+                    "spacy": "False",
+                    "keras": "False",
+                    "gensim": "False"
+                },
+                "lemmatizationLib": {
+                    "nltk": "True",
+                    "textblob": "False",
+                    "spacy": "False"
+                },
+                "stopwordsRemovalLib": {
+                    "nltk": "True",
+                    "spacy": "False",
+                    "gensim": "False"
+                }
+            }
+        },
+        "textFeatureExtraction": {
+            "n_grams": "False",
+            "n_grams_config": {
+                "min_n": 1,
+                "max_n": 1
+            },
+            "pos_tags": "False",
+            "pos_tags_lib": {
+                "nltk": "True",
+                "textblob": "False",
+                "spacy": "False"
+            },
+            "keywordsExtraction": "False",
+            "keywordsExtraction_config": {
+                "ratio": 0.2,
+                "words": "None",
+                "scores": "False",
+                "pos_filter": "NN,JJ",
+                "lemmatize": "False"
+            },
+            "shallowParsing": "False",
+            "shallowParsing_lib": {
+                "spacy": "True",
+                "textblob": "False",
+                "nltk": "False"
+            },
+            "namedEntityRecognition": "False"
+        },
+        "textConversionMethod": {
+            "TF_IDF": "True",
+            "TF_IDF(SVD)": "False",
+            "CountVectors": "False",
+            "Word2Vec": "False",
+            "FastText": "False",
+            "Glove": "False",
+            "SentenceTransformer": "False",
+            "HashingTF_IDF": "False"
+        },
+        "embeddingSize": {
+            "Glove": {
+                "default": "True",
+                "50d": "False",
+                "100d": "False",
+                "200d": "False",
+                "300d": "False",
+                "glove_100d": "False",
+                "glove_6B_300": "False"
+            },
+            "FastText": {
+                "default": "True"
+            },
+            "TF_IDF(SVD)": {
+                "default": "True",
+                "50d": "False",
+                "100d": "False",
+                "200d": "False",
+                "300d": "False"
+            },
+            "TF_IDF": {
+                "maxFeatures": "3000"
+            },
+            "CountVectors": {
+                "maxFeatures": "3000"
+            },
+            "HashingTF_IDF": {
+                "maxFeatures": "3000"
+            },
+            "SentenceTransformerDimension": {
+                "maxFeatures": "768"
+            }
+        }
+    },
+    "test_ratio": 0.2,
+    "text_features": [],
+    "train_features": [
+        "accepted",
+        "age",
+        "average_monthly_expenses",
+        "average_transaction_amount",
+        "brand",
+        "channel",
+        "credit_score",
+        "feature_25",
+        "feature_26",
+        "feature_27",
+        "feature_28",
+        "feature_29",
+        "feature_30",
+        "feature_31",
+        "feature_32",
+        "feature_33",
+        "feature_34",
+        "feature_35",
+        "feature_36",
+        "feature_37",
+        "feature_38",
+        "feature_39",
+        "feature_40",
+        "feature_41",
+        "feature_42",
+        "feature_43",
+        "feature_44",
+        "feature_45",
+        "feature_46",
+        "feature_47",
+        "feature_48",
+        "feature_49",
+        "feature_50",
+        "investment_portfolio_value",
+        "loan_repayment_history",
+        "metro_city",
+        "net_worth",
+        "number_of_credit_cards",
+        "number_of_dependents",
+        "number_of_transactions",
+        "offer_tone",
+        "product",
+        "product_category",
+        "profession",
+        "savings_balance",
+        "total_assets",
+        "total_debt",
+        "total_liabilities",
+        "yearly_income",
+        "years_of_education"
+    ],
+    "targetPath": "AI2093"
+}
